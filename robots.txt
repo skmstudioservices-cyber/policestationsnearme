@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://policestationsnearme.pages.dev/sitemap.xml

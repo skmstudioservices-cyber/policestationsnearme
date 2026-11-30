@@ -1,0 +1,74 @@
+{
+  "origin": "https://policestationsnearme.pages.dev",
+  "siteName": "Police Stations Near Me",
+  "slug": "police-station-jurisdiction-and-services-guide",
+  "categoryLabel": "police station",
+  "kicker": "Police station services",
+  "title": "Police Stations Near Me: Jurisdiction, Citizen Services and Emergency Contacts",
+  "description": "Understand police station jurisdiction, specialist units, complaint preparation and emergency options before visiting a police station in India.",
+  "intro": "A police station is not interchangeable with every police office or help desk. The nearest pin may be a traffic unit, outpost or specialist desk. Verify the responsible station and current public services through official state police channels.",
+  "guideCardTitle": "Police station guide: jurisdiction, services and emergency contacts",
+  "guideCardDescription": "Understand station types, prepare complaint information and identify the right official channel.",
+  "sections": [
+    {
+      "heading": "Understand the difference between station types",
+      "body": "A local police station generally handles policing within a defined area, while traffic police, cyber crime units, women's help desks, child protection units and outposts may handle specialist or limited functions. A directory label can be broad or incomplete. Confirm the office type and jurisdiction before setting out for a routine administrative matter.",
+      "points": [
+        "Ask whether the listing is a full station, outpost or specialist unit.",
+        "Check which station covers the incident location.",
+        "For cyber incidents, check the official national or state cyber reporting route.",
+        "Use 112 for immediate emergencies rather than waiting for office confirmation."
+      ]
+    },
+    {
+      "heading": "Prepare information for a complaint or follow-up",
+      "body": "Write down a concise factual timeline with dates, locations and relevant details. Keep supporting documents and digital evidence in their original form, with copies for reference. Avoid public posts containing sensitive identity details, phone numbers, addresses or evidence. Ask the receiving officer how to obtain an acknowledgement or reference number.",
+      "points": [
+        "Bring identification if requested for the process.",
+        "Keep the date, time and location of the incident clear.",
+        "Save relevant messages, receipts, photographs or vehicle information.",
+        "Record the complaint reference and the official follow-up channel."
+      ]
+    },
+    {
+      "heading": "Use official channels and protect personal information",
+      "body": "State police websites may provide station directories, online complaint services, tenant or employee verification and traffic information. Services are not uniform across India. Use the official state portal and verify the address before submitting personal details. Never share an OTP, password or payment to an unofficial intermediary claiming to speed up a police process.",
+      "points": [
+        "Use the official state police website for local services.",
+        "Check the privacy and authenticity of an online form.",
+        "Do not publish sensitive personal information in map feedback.",
+        "Keep a record of official acknowledgements and instructions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the nearest police station always responsible for my complaint?",
+      "a": "Not necessarily. Jurisdiction is based on the incident location and applicable procedure. Ask the official control room or station to confirm the correct office."
+    },
+    {
+      "q": "What number should I call for an immediate police emergency?",
+      "a": "Use 112 for emergency response in India. Provide your location and a concise description of the danger or incident."
+    },
+    {
+      "q": "Can I use a police station directory for tenant verification?",
+      "a": "Some state or city police services provide tenant or employee verification, but processes differ. Follow the official state police website's procedure."
+    },
+    {
+      "q": "How do I check whether a police office is a cyber crime unit?",
+      "a": "Verify the unit type and contact information through the official state police directory. A generic map pin may not identify specialist responsibilities."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Emergency Response Support System 112",
+      "url": "https://112.gov.in/",
+      "note": "Official emergency response information."
+    },
+    {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in/",
+      "note": "Official channel for reporting cyber crime in India."
+    }
+  ]
+}

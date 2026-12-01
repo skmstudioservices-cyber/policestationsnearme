@@ -70,5 +70,66 @@
       "url": "https://cybercrime.gov.in/",
       "note": "Official channel for reporting cyber crime in India."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "police-station-jurisdiction-complaint-and-visit-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "police station",
+      "title": "Visiting a Police Station: Jurisdiction, Complaint Details and Safe Contact",
+      "description": "Prepare for a police-station visit by checking jurisdiction, organising incident details, carrying relevant records and using official emergency channels.",
+      "intro": "A police-station map listing helps locate a building, but it does not confirm jurisdiction, duty staffing or the right desk for a particular request. For immediate danger or an emergency in India, call 112. For non-urgent matters, use official police contact details and follow local instructions.",
+      "sections": [
+        {
+          "heading": "Identify the right station and jurisdiction",
+          "body": "A nearby station may not be the station responsible for the place where an incident occurred. Check the police district or jurisdiction using official police information, and contact the station before travelling when the matter is non-urgent. Do not delay emergency assistance while trying to find the exact station on a map.",
+          "points": [
+            "For immediate danger in India, call 112.",
+            "Confirm the relevant police district or jurisdiction through official channels.",
+            "Use the published official contact number for non-urgent enquiries."
+          ]
+        },
+        {
+          "heading": "Organise facts and supporting information",
+          "body": "Write down the date, time, place and a clear sequence of events. Keep relevant documents, messages, photographs or reference numbers in their original form and avoid editing evidence. Ask the police what information is needed and request an acknowledgement or reference for submitted material.",
+          "points": [
+            "Prepare a factual timeline and location details.",
+            "Keep original records and preserve digital evidence.",
+            "Note the complaint or acknowledgement reference supplied."
+          ]
+        },
+        {
+          "heading": "Use safe and official communication",
+          "body": "Follow directions from police staff and use official reporting channels. Do not pay an intermediary to register a complaint or share sensitive credentials. If a matter is urgent, use emergency response rather than email or a directory listing. For legal advice about the process, consult a qualified advocate.",
+          "points": [
+            "Communicate through official station or police channels.",
+            "Do not share OTPs, passwords or banking credentials.",
+            "Seek qualified legal advice for procedural questions."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I go to the nearest police station for every incident?",
+          "a": "Not always. Jurisdiction and service responsibilities can differ. For emergencies call 112; for non-urgent matters confirm the correct station through official police channels."
+        },
+        {
+          "q": "What should I take when reporting an incident?",
+          "a": "Prepare the date, time, location, factual sequence and relevant original records. Follow the station's instructions and keep an acknowledgement reference."
+        },
+        {
+          "q": "Does a directory listing provide emergency police response?",
+          "a": "No. For immediate danger in India call 112 rather than relying on a map listing or a routine station visit."
+        }
+      ],
+      "sources": [
+        {
+          "label": "112 India Emergency Response Support System",
+          "url": "https://112.gov.in/",
+          "note": "Official emergency response channel."
+        }
+      ]
+    }
   ]
 }
